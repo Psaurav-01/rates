@@ -1,0 +1,3 @@
+portfolio,value,dv01,convexity,pnl_parallel +100bp,pnl_parallel -100bp,"pnl_steepener: 2Y -50, 30Y +50","pnl_flattener: 2Y +50, 30Y -50"
+bullet 10Y,100.0,0.0802,73.7809,-7.6649,8.4033,1.9673,-1.9271
+barbell 0.54 x 2Y + 0.46 x 30Y,100.0,0.0802,158.1463,-7.2943,8.8848,-0.9332,1.2107

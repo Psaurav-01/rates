@@ -1,0 +1,5 @@
+strategy,effectiveness_rolling_pct,effectiveness_lookahead_pct,gross_rolling,gross_lookahead
+"DV01 hedge, 10Y",84.98,84.98,2.13,2.13
+"PC1 hedge, 10Y",85.84,85.47,1.99,1.9
+"PC1+PC2 hedge, 2Y+10Y",82.5,87.47,10.81,7.01
+"PC1-3 hedge, 2Y+5Y+10Y",66.55,79.92,22.47,17.29

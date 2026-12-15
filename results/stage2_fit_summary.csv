@@ -1,0 +1,5 @@
+model,median_rmse_bp,p90_rmse_bp,max_rmse_bp,worst_day,loo_3Y_mae_bp,loo_7Y_mae_bp,loo_20Y_mae_bp
+"Nelson-Siegel, fixed tau (Diebold-Li, 3 params)",10.09,20.37,48.62,2023-04-21,5.4,13.73,16.41
+"Nelson-Siegel, free tau (4 params)",4.39,8.85,29.76,2008-09-24,4.64,4.68,11.95
+Svensson (6 params),2.82,4.57,20.87,2007-12-21,3.63,4.08,13.94
+"PCHIP bootstrap (Stage 1, exact fit)",0.0,0.0,0.0,,2.63,3.75,11.98

@@ -1,0 +1,5 @@
+factor,compared_with,corr
+level b0,30Y par,0.97
+short end b0+b1,3M par,0.997
+slope -b1,10Y - 3M,0.995
+curvature b2,2x2Y - 3M - 10Y,0.98

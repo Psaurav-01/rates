@@ -1,0 +1,10 @@
+[project]
+name = "rates"
+version = "0.1.0"
+description = "US Treasury curve construction, Nelson-Siegel/Svensson, PCA, rate risk and Hull-White on 20 years of real data"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

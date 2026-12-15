@@ -1,0 +1,3 @@
+spread,mean_bp,median_bp,sd_bp,min_bp,max_bp,max_date,pct_days_positive
+SOFR - fed funds,-0.13,-1.0,8.16,-15.0,295.0,2019-09-17,32.66
+SOFR - 1M bill (act/360),2.51,0.22,17.56,-79.72,318.87,2019-09-17,58.08

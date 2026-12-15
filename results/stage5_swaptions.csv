@@ -1,0 +1,5 @@
+swaption,strike_pct,jamshidian_bp,tree_european_bp,tree_vs_analytic_pct,mc_european_bp,bermudan_bp,mc_lsm_bermudan_bp,max_coterminal_european_bp,bermudan_premium_pct,bermudan_over_max_european_pct,implied_normal_vol_bp
+"1Y x 5Y payer, ATM",4.776,134.707,134.393,-0.233,134.436,204.169,203.644,147.765,51.92,38.171,80.305
+"2Y x 10Y payer, ATM",5.025,305.937,306.32,0.125,304.731,499.245,498.843,356.563,62.982,40.016,76.023
+"5Y x 5Y payer, ATM",5.071,239.3,239.444,0.06,238.338,274.632,273.851,239.3,14.696,14.765,77.511
+"10Y x 10Y payer, ATM",6.019,413.411,413.684,0.066,415.242,490.575,491.121,413.411,18.587,18.665,71.336

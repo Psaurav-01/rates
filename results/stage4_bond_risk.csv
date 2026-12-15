@@ -1,0 +1,5 @@
+bond,coupon_pct,price,mod_duration,dv01_per_100,convexity
+2Y par bond,4.74,100.0,1.9316,0.0193,3.8066
+5Y par bond,4.73,100.0,4.5108,0.0451,21.6848
+10Y par bond,4.88,100.0,8.0224,0.0802,73.7809
+30Y par bond,5.26,100.0,15.1966,0.152,339.906

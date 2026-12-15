@@ -1,0 +1,22 @@
+                                                   step       rows
+                        raw rows (FRED, 7-day calendar)       7651
+removed: every Treasury tenor blank (weekends/holidays)       2411
+                    trading days with some tenors blank          0
+                                      trading days kept       5240
+                                             first date 2006-01-03
+                                              last date 2026-12-11
+                                 linear_zero                                   flat_forward                         cubic_zero                           pchip_zero
+method                   Linear in zero rate  Log-linear in discount factor (flat forwards)  Natural cubic spline in zero rate  Monotone cubic (PCHIP) in zero rate
+max_reprice_error_bp                     0.0                                            0.0                                0.0                                  0.0
+median_max_fwd_jump_bp                 56.21                                          47.56                              11.68                                13.43
+median_fwd_roughness_bp                 5.36                                           5.65                               0.42                                 0.86
+days_with_negative_fwd                    16                                             16                                 99                                  117
+loo_3Y_mae_bp                           4.69                                          11.91                               3.27                                 2.63
+loo_3Y_p95_bp                          11.07                                          30.89                               8.83                                 6.55
+loo_7Y_mae_bp                           6.26                                           4.43                               3.41                                 3.77
+loo_7Y_p95_bp                          17.44                                          15.08                                8.6                                 8.65
+loo_20Y_mae_bp                         15.93                                          11.99                              12.74                                11.98
+loo_20Y_p95_bp                         32.22                                          24.48                              35.13                                 31.1
+2s10s: min -108bp on 2023-07-03, max 291bp on 2011-02-04, inverted on 779 days
+latest par: {'1M': np.float64(4.29), '3M': np.float64(4.37), '6M': np.float64(4.55), '1Y': np.float64(4.69), '2Y': np.float64(4.74), '3Y': np.float64(4.72), '5Y': np.float64(4.73), '7Y': np.float64(4.8), '10Y': np.float64(4.88), '20Y': np.float64(5.3), '30Y': np.float64(5.26)}
+latest zero (PCHIP): {np.float64(0.25): np.float64(4.323), np.float64(0.5): np.float64(4.499), np.float64(1.0): np.float64(4.636), np.float64(2.0): np.float64(4.687), np.float64(3.0): np.float64(4.665), np.float64(4.0): np.float64(4.668), np.float64(5.0): np.float64(4.676), np.float64(6.0): np.float64(4.709), np.float64(7.0): np.float64(4.754), np.float64(8.0): np.float64(4.784), np.float64(9.0): np.float64(4.812), np.float64(10.0): np.float64(4.845), np.float64(12.0): np.float64(4.95), np.float64(15.0): np.float64(5.17), np.float64(20.0): np.float64(5.401), np.float64(25.0): np.float64(5.382), np.float64(30.0): np.float64(5.25)}

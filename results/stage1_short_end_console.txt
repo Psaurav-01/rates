@@ -1,0 +1,13 @@
+SOFR sample: 2018-04-03 to 2026-12-11, 2171 days (days with SOFR, fed funds and a Treasury quote)
+                  spread  mean_bp  median_bp  sd_bp  min_bp  max_bp   max_date  pct_days_positive
+        SOFR - fed funds    -0.13      -1.00   8.16  -15.00  295.00 2019-09-17              32.66
+SOFR - 1M bill (act/360)     2.51       0.22  17.56  -79.72  318.87 2019-09-17              58.08
+  2018: SOFR - fed funds mean    2.3bp, sd   5.9bp
+  2019: SOFR - fed funds mean    4.2bp, sd  19.9bp
+  2020: SOFR - fed funds mean   -0.5bp, sd   3.4bp
+  2021: SOFR - fed funds mean   -4.0bp, sd   1.5bp
+  2022: SOFR - fed funds mean   -4.5bp, sd   2.3bp
+  2023: SOFR - fed funds mean   -2.0bp, sd   1.5bp
+  2024: SOFR - fed funds mean    0.1bp, sd   3.3bp
+  2025: SOFR - fed funds mean    3.0bp, sd   6.4bp
+  2026: SOFR - fed funds mean    0.9bp, sd   3.6bp

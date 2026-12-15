@@ -1,0 +1,4 @@
+PC,NS_factor,loading_cos,score_corr_with_NS_beta_change
+PC1,level (1),0.953,0.868
+PC2,slope (-L),0.844,0.576
+PC3,curvature (C),0.677,0.595

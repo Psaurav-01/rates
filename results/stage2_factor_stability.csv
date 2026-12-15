@@ -1,0 +1,9 @@
+model,factor,corr
+NS fixed tau,b0 vs 30Y,0.97
+NS fixed tau,-b1 vs 10Y-3M,0.995
+NS fixed tau,b2 vs 2x2Y-3M-10Y,0.98
+NS fixed tau,median daily |change| b2 (bp),8.143
+NS free tau,b0 vs 30Y,0.658
+NS free tau,-b1 vs 10Y-3M,0.779
+NS free tau,b2 vs 2x2Y-3M-10Y,0.433
+NS free tau,median daily |change| b2 (bp),6.655

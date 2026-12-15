@@ -1,0 +1,5 @@
+key,method,max_reprice_error_bp,median_max_fwd_jump_bp,median_fwd_roughness_bp,days_with_negative_fwd,loo_3Y_mae_bp,loo_3Y_p95_bp,loo_7Y_mae_bp,loo_7Y_p95_bp,loo_20Y_mae_bp,loo_20Y_p95_bp
+linear_zero,Linear in zero rate,0.0,56.209,5.356,16,4.69,11.065,6.263,17.444,15.928,32.219
+flat_forward,Log-linear in discount factor (flat forwards),0.0,47.562,5.653,16,11.914,30.891,4.428,15.082,11.989,24.484
+cubic_zero,Natural cubic spline in zero rate,0.0,11.677,0.416,99,3.27,8.834,3.408,8.602,12.744,35.129
+pchip_zero,Monotone cubic (PCHIP) in zero rate,0.0,13.433,0.862,117,2.634,6.548,3.765,8.649,11.982,31.1

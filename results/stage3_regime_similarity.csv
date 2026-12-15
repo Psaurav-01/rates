@@ -1,0 +1,6 @@
+regime,PC1_cos_vs_full,PC2_cos_vs_full,PC3_cos_vs_full,PC1_loading_3M,PC1_loading_10Y
+2006-08 pre-ZLB / GFC,0.965,0.695,0.711,0.182,0.24
+2008-15 zero rates,0.982,0.801,0.206,0.006,0.294
+2015-20 normalisation,0.999,0.972,0.971,0.05,0.276
+2020-22 zero rates,0.984,0.909,0.804,0.011,0.292
+"2022-26 hikes, high rates",0.991,0.969,0.982,0.052,0.261

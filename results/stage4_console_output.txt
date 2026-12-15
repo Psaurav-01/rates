@@ -1,0 +1,55 @@
+Bond risk on 2026-12-11:
+         bond  coupon_pct  price  mod_duration  dv01_per_100  convexity
+ 2Y par bond        4.74  100.0        1.9316        0.0193     3.8066
+ 5Y par bond        4.73  100.0        4.5108        0.0451    21.6848
+10Y par bond        4.88  100.0        8.0224        0.0802    73.7809
+30Y par bond        5.26  100.0       15.1966        0.1520   339.9060
+
+30Y par bond, parallel shifts (per 100 face):
+  shift_bp  exact_change  duration_only  dur_plus_convexity  error_duration_only  error_with_convexity
+     -300       65.7803        45.5898             60.8856             -20.1906               -4.8948
+     -200       38.5329        30.3932             37.1913              -8.1397               -1.3416
+     -100       17.0508        15.1966             16.8961              -1.8542               -0.1547
+      -50        8.0413         7.5983              8.0232              -0.4430               -0.0181
+       50       -7.1903        -7.5983             -7.1734              -0.4080                0.0169
+      100      -13.6320       -15.1966            -13.4971              -1.5646                0.1349
+      200      -24.6151       -30.3932            -23.5951              -5.7781                1.0200
+      300      -33.5365       -45.5898            -30.2940             -12.0533                3.2425
+
+Bullet vs barbell (per 100 invested):
+                                          0                               1
+portfolio                       bullet 10Y  barbell 0.54 x 2Y + 0.46 x 30Y
+value                                100.0                           100.0
+dv01                                0.0802                          0.0802
+convexity                          73.7809                        158.1463
+pnl_parallel +100bp                -7.6649                         -7.2943
+pnl_parallel -100bp                 8.4033                          8.8848
+pnl_steepener: 2Y -50, 30Y +50      1.9673                         -0.9332
+pnl_flattener: 2Y +50, 30Y -50     -1.9271                          1.2107
+
+Key-rate DV01 (per 100, par inputs bumped 1bp):
+                  1M   3M   6M   1Y      2Y   3Y   5Y   7Y     10Y  20Y     30Y
+bullet 10Y     -0.0  0.0  0.0 -0.0 -0.0000 -0.0  0.0  0.0  0.0787  0.0  0.0000
+barbell 2Y+30Y  0.0 -0.0 -0.0 -0.0  0.0102  0.0  0.0  0.0 -0.0000  0.0  0.0692
+
+Hedge backtest: 4734 days, 2008-01-09 to 2026-12-11
+      period               strategy  days  daily_sd_per_100  hedge_effectiveness_pct  worst_day      p1  avg_gross_hedge_notional
+full 2008-26               unhedged  4734            1.0643                   0.0000    -7.3908 -2.5668                    0.0000
+full 2008-26        DV01 hedge, 10Y  4734            0.4125                  84.9765    -4.4931 -1.0766                    2.1258
+full 2008-26         PC1 hedge, 10Y  4734            0.4006                  85.8352    -3.2977 -1.0265                    1.9928
+full 2008-26  PC1+PC2 hedge, 2Y+10Y  4734            0.4452                  82.5046    -3.8880 -1.1557                   10.8054
+full 2008-26 PC1-3 hedge, 2Y+5Y+10Y  4734            0.6156                  66.5476    -6.2315 -1.8597                   22.4689
+period                  2008 GFC  2008-15 zero rates  2015-20 normalisation  2020-22 zero rates  2022-26 hikes, high rates  full 2008-26
+strategy                                                                                                                                
+DV01 hedge, 10Y             79.8                86.7                   85.7                86.3                       81.6          85.0
+PC1 hedge, 10Y              86.3                86.6                   85.1                85.2                       85.0          85.8
+PC1+PC2 hedge, 2Y+10Y       85.4                78.8                   83.6                81.0                       89.4          82.5
+PC1-3 hedge, 2Y+5Y+10Y      60.8                48.5                   80.7                75.0                       88.5          66.5
+unhedged                     0.0                 0.0                    0.0                 0.0                        0.0           0.0
+
+Diagnostic: rolling vs full-sample (look-ahead) loadings
+               strategy  effectiveness_rolling_pct  effectiveness_lookahead_pct  gross_rolling  gross_lookahead
+       DV01 hedge, 10Y                      84.98                        84.98           2.13             2.13
+        PC1 hedge, 10Y                      85.84                        85.47           1.99             1.90
+ PC1+PC2 hedge, 2Y+10Y                      82.50                        87.47          10.81             7.01
+PC1-3 hedge, 2Y+5Y+10Y                      66.55                        79.92          22.47            17.29

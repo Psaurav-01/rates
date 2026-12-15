@@ -1,0 +1,47 @@
+{
+  "taken_at_utc": "2026-12-15T18:40:07+00:00",
+  "treasury_par": {
+    "source": "FRED, Board of Governors H.15 constant-maturity Treasury yields (par, % p.a.)",
+    "url_template": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}",
+    "series": [
+      "DGS1MO",
+      "DGS3MO",
+      "DGS6MO",
+      "DGS1",
+      "DGS2",
+      "DGS3",
+      "DGS5",
+      "DGS7",
+      "DGS10",
+      "DGS20",
+      "DGS30",
+      "DFF",
+      "SOFR"
+    ],
+    "first_date": "2006-01-01",
+    "last_date": "2026-12-14",
+    "rows": 7651,
+    "missing_values_per_column": {
+      "DGS1MO": 2411,
+      "DGS3MO": 2411,
+      "DGS6MO": 2411,
+      "DGS1": 2411,
+      "DGS2": 2411,
+      "DGS3": 2411,
+      "DGS5": 2411,
+      "DGS7": 2411,
+      "DGS10": 2411,
+      "DGS20": 2411,
+      "DGS30": 2411,
+      "DFF": 1,
+      "SOFR": 5479
+    }
+  },
+  "gsw": {
+    "source": "Federal Reserve, Gurkaynak, Sack and Wright (2006) Svensson yield curve, feds200628.csv",
+    "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+    "first_date": "1961-06-14",
+    "last_date": "2026-12-04",
+    "rows": 17083
+  }
+}

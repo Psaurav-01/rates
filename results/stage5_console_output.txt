@@ -1,0 +1,73 @@
+Calibration window 2025-12-12 to 2026-12-11 (250 daily changes)
+  fit on all maturities : a = 0.0001, sigma = 69.8 bp, RMSE 13.3 bp vol
+  fit on 2Y-30Y only    : a = 0.0185, sigma = 82.8 bp, RMSE 1.6 bp vol
+ maturity_y  realised_bp  hw_all maturities_bp  hw_2Y-30Y only_bp
+        0.2         34.2                  69.8               82.6
+        0.5         40.8                  69.8               82.4
+        1.0         59.8                  69.8               82.0
+        2.0         79.9                  69.8               81.3
+        3.0         81.7                  69.8               80.5
+        4.0         81.5                  69.8               79.8
+        5.0         80.9                  69.8               79.1
+        6.0         80.0                  69.8               78.4
+        7.0         78.3                  69.8               77.7
+        8.0         76.4                  69.8               77.0
+        9.0         74.4                  69.8               76.3
+       10.0         73.3                  69.8               75.6
+       12.0         71.8                  69.8               74.2
+       15.0         70.4                  69.7               72.3
+       20.0         70.5                  69.7               69.2
+       25.0         68.6                  69.7               66.3
+       30.0         63.4                  69.7               63.6
+
+                    window      start        end      a  sigma_bp  fit_rmse_bp  realised_3M_bp  model_3M_bp
+           last 1y (main) 2025-12-12 2026-12-11 0.0185   82.7808       1.6401         34.1593      82.5900
+             full 2006-26 2006-01-04 2026-12-11 0.0001   90.8875       3.3977         70.7017      90.8863
+       2008-15 zero rates 2008-12-16 2015-12-16 0.0001   92.8902      14.8776         19.5047      92.8891
+    2015-20 normalisation 2015-12-17 2020-03-13 0.0001   66.1855       3.7460         41.0370      66.1847
+2022-26 hikes, high rates 2022-03-17 2026-12-11 0.0218  113.0480       2.6082         58.3551     112.7408
+
+Pricing date 2026-12-11, a = 0.0185, sigma = 82.8 bp
+ATM-forward put, expiry 2y, on 7y zero bond (per 1 face):
+  steps_per_year     tree  analytic  rel_error_pct
+              6 0.015541    0.0157      -1.007496
+             12 0.015649    0.0157      -0.321038
+             24 0.015692    0.0157      -0.049438
+             48 0.015706    0.0157       0.041029
+             96 0.015708    0.0157       0.055461
+            192 0.015706    0.0157       0.041221
+
+ATM caps (quarterly, from 3M):
+ cap  atm_strike_pct  price_bp_of_notional
+ 1Y            4.77                 16.64
+ 2Y            4.77                 52.19
+ 3Y            4.73                 96.68
+ 5Y            4.72                200.69
+ 7Y            4.79                316.21
+10Y            4.87                495.01
+caplet implied normal vol (bp): {0.25: 83.4, 1.0: 82.8, 2.0: 82.0, 5.0: 79.9, 9.75: 76.7}
+
+             swaption  strike_pct  jamshidian_bp  tree_european_bp  tree_vs_analytic_pct  mc_european_bp  bermudan_bp  mc_lsm_bermudan_bp  max_coterminal_european_bp  bermudan_premium_pct  bermudan_over_max_european_pct  implied_normal_vol_bp
+  1Y x 5Y payer, ATM       4.776        134.707           134.393                -0.233         134.436      204.169             203.644                     147.765                51.920                          38.171                 80.305
+ 2Y x 10Y payer, ATM       5.025        305.937           306.320                 0.125         304.731      499.245             498.843                     356.563                62.982                          40.016                 76.023
+  5Y x 5Y payer, ATM       5.071        239.300           239.444                 0.060         238.338      274.632             273.851                     239.300                14.696                          14.765                 77.511
+10Y x 10Y payer, ATM       6.019        413.411           413.684                 0.066         415.242      490.575             491.121                     413.411                18.587                          18.665                 71.336
+
+                    window    a  sigma_bp  cap_5Y_atm_bp  swaption_1x5_bp  swaption_10x10_bp
+           last 1y (main) 0.02     82.78         200.68           134.69             413.29
+             full 2006-26 0.00     90.89         226.60           155.93             537.45
+       2008-15 zero rates 0.00     92.89         231.58           159.37             549.21
+    2015-20 normalisation 0.00     66.19         165.14           113.56             392.00
+2022-26 hikes, high rates 0.02    113.05         272.56           182.21             547.07
+
+Vasicek on monthly-average SOFR:
+                                                  0
+sample                    2018-04-03 to 2026-12-11
+monthly_obs                                    105
+ar1_phi                                      0.995
+a_implied                                   0.0596
+half_life_years                            11.6391
+long_run_mean_pct                           7.0682
+sigma_bp                                    71.812
+sofr_on_pricing_date_pct                      4.13
+curve_short_rate_f0_pct                     4.2446

@@ -1,0 +1,7 @@
+step,rows
+"raw rows (FRED, 7-day calendar)",7651
+removed: every Treasury tenor blank (weekends/holidays),2411
+trading days with some tenors blank,0
+trading days kept,5240
+first date,2006-01-03
+last date,2026-12-11
